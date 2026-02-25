@@ -1,0 +1,73 @@
+index.html
+style.css
+script.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Research Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#section1">Intro</a>
+  <a href="#section2">Research</a>
+  <a href="#section3">Conclusion</a>
+</nav>
+
+<section id="section1">
+  <h1>Introduction</h1>
+</section>
+
+<section id="section2">
+  <h1>Research</h1>
+</section>
+
+<section id="section3">
+  <h1>Conclusion</h1>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  background: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+}
+
+#section1 { background: #f4f4f4; }
+#section2 { background: #e0e0e0; }
+#section3 { background: #cccccc; }
+window.addEventListener("scroll", function() {
+  console.log("Scrolling...");
+});
